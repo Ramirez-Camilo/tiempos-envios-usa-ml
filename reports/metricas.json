@@ -1,0 +1,112 @@
+{
+  "tarjetas": {
+    "Total Pedidos": 240,
+    "Días SAC": 0.76,
+    "Días CEDI": 3.15,
+    "Días COMEX": 2.08,
+    "Tiempo Contabilidad": 0.18,
+    "Tiempo Tránsito": 2.32,
+    "Tiempo Total": 7.24
+  },
+  "tarjetas_sin_atipicos": {
+    "Total Pedidos": 240,
+    "Días SAC": 0.76,
+    "Días CEDI": 3.15,
+    "Días COMEX": 0.97,
+    "Tiempo Contabilidad": 0.18,
+    "Tiempo Tránsito": 2.32,
+    "Tiempo Total": 7.24
+  },
+  "problemas_calidad_datos": 3,
+  "km_mediana_dias": 6.0,
+  "eta_backtest": {
+    "casos": 746,
+    "MAE_eta_dias": 1.4,
+    "MAE_base_dias": 2.38,
+    "cobertura_p80_%": 87.8,
+    "corte_entrenamiento": "2026-10-15"
+  },
+  "eta_backtest_por_hito": {
+    "Compra": {
+      "casos": 83,
+      "MAE_eta": 2.39,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.9
+    },
+    "Registro SAC": {
+      "casos": 83,
+      "MAE_eta": 2.46,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.89
+    },
+    "Solicitud a tienda": {
+      "casos": 82,
+      "MAE_eta": 1.82,
+      "MAE_base": 2.38,
+      "cobertura_p80": 0.9
+    },
+    "Salida de calidad": {
+      "casos": 83,
+      "MAE_eta": 1.08,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.92
+    },
+    "Solicitud de factura": {
+      "casos": 83,
+      "MAE_eta": 1.12,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.92
+    },
+    "Facturado": {
+      "casos": 83,
+      "MAE_eta": 1.02,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.86
+    },
+    "Solicitud de guía": {
+      "casos": 83,
+      "MAE_eta": 0.98,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.87
+    },
+    "Guía generada": {
+      "casos": 83,
+      "MAE_eta": 0.89,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.86
+    },
+    "Enviado": {
+      "casos": 83,
+      "MAE_eta": 0.84,
+      "MAE_base": 2.39,
+      "cobertura_p80": 0.8
+    }
+  },
+  "pedidos_abiertos_por_alerta": {
+    "En tiempo": 16,
+    "Atrasado": 12,
+    "En riesgo": 1
+  },
+  "costo_envio": {
+    "Gradient Boosting": {
+      "MAE_usd": 6.23,
+      "MAE_%_del_costo": 14.04
+    },
+    "Ridge (lineal)": {
+      "MAE_usd": 6.37,
+      "MAE_%_del_costo": 14.34
+    },
+    "Línea base (mediana por producto)": {
+      "MAE_usd": 6.94,
+      "MAE_%_del_costo": 15.62
+    }
+  },
+  "resumen_costos": {
+    "envios_con_costo": 218,
+    "costo_promedio_usd": 44.39,
+    "costo_mediano_usd": 37.72,
+    "participacion_flete_%": 64.5,
+    "participacion_fuel_%": 21.2,
+    "recargo_fuel_sobre_flete_%": 33.1
+  }
+}

@@ -1,0 +1,4 @@
+﻿pedido,etapa,dias,desde,hasta,problema
+1290,COMEX (Guía),243.0,2025-07-28,2026-07-29,Duración atípica (¿año mal digitado?)
+1215,Solicitud Tienda,732.0,2026-11-23,2029-11-26,Duración atípica (¿año mal digitado?)
+1215,Calidad,,2029-11-26,2026-11-26,Fecha final anterior a la inicial

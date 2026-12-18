@@ -1,0 +1,30 @@
+﻿pedido,fecha_compra,ultimo_hito,dias_habiles_abierto,eta_probable,eta_80%,alerta
+1305,2026-06-26,Solicitud a tienda,113.0,2026-07-06,2026-07-09,Atrasado
+1370,2026-08-10,Solicitud a tienda,86.0,2026-08-14,2026-08-20,Atrasado
+1340,2026-08-19,Solicitud a tienda,80.0,2026-08-26,2026-08-31,Atrasado
+1224,2026-10-07,Solicitud a tienda,45.0,2026-10-21,2026-10-26,Atrasado
+1432,2026-10-27,Solicitud a tienda,32.0,2026-11-03,2026-11-06,Atrasado
+1437,2026-10-30,Solicitud a tienda,29.0,2026-11-09,2026-11-12,Atrasado
+1203,2026-11-06,Solicitud a tienda,25.0,2026-11-12,2026-11-18,Atrasado
+1328,2026-11-16,Solicitud a tienda,19.0,2026-11-23,2026-11-26,Atrasado
+1336,2026-11-17,Solicitud a tienda,19.0,2026-11-25,2026-11-30,Atrasado
+1274,2026-11-20,Solicitud a tienda,16.0,2026-11-26,2026-12-01,Atrasado
+1214,2026-11-26,Solicitud a tienda,12.0,2026-12-04,2026-12-10,Atrasado
+1341,2026-11-26,Registro SAC,12.0,2026-12-04,2026-12-10,Atrasado
+1390,2026-12-04,Solicitud a tienda,6.0,2026-12-14,2026-12-17,En riesgo
+1281,2026-11-27,Guía generada,11.0,2026-12-17,2026-12-18,En tiempo
+1236,2026-12-03,Guía generada,7.0,2026-12-16,2026-12-17,En tiempo
+1402,2026-12-04,Enviado,6.0,2026-12-17,2026-12-17,En tiempo
+1309,2026-12-04,Salida de calidad,6.0,2026-12-16,2026-12-18,En tiempo
+1301,2026-12-07,Enviado,5.0,2026-12-15,2026-12-15,En tiempo
+1258,2026-12-08,Solicitud a tienda,4.0,2026-12-21,2026-12-24,En tiempo
+1303,2026-12-08,Solicitud a tienda,4.0,2026-12-18,2026-12-23,En tiempo
+1316,2026-12-09,Enviado,4.0,2026-12-17,2026-12-17,En tiempo
+1256,2026-12-10,Solicitud a tienda,3.0,2026-12-17,2026-12-22,En tiempo
+1383,2026-12-10,Solicitud de guía,3.0,2026-12-18,2026-12-21,En tiempo
+1334,2026-12-11,Solicitud de guía,2.0,2026-12-18,2026-12-21,En tiempo
+1237,2026-12-11,Solicitud a tienda,2.0,2026-12-17,2026-12-22,En tiempo
+1342,2026-12-11,Solicitud a tienda,2.0,2026-12-18,2026-12-23,En tiempo
+1254,2026-12-14,Solicitud a tienda,1.0,2026-12-21,2026-12-24,En tiempo
+1403,2026-12-15,Compra,0.0,2026-12-23,2026-12-28,En tiempo
+1363,2026-12-15,Compra,0.0,2026-12-23,2026-12-28,En tiempo
